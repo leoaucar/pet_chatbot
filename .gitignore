@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+client_secret*.json
+gha-creds-*.json
+*.pem
+*.key
+
+# Personal data: the tester list lives only in the database
+testers*
+!testers*.go
+
+# Database copies
+*.dump
+*.sql.gz
+
+# Go
+/bin/
+/tmp/
+*.exe
+*.test
+*.out
+coverage.*
+go.work
+go.work.sum
+
+# Tools and editors
+.terraform/
+*.tfstate*
+*.tfvars
+.claude/settings.local.json
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
