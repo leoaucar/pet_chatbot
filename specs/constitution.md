@@ -18,6 +18,8 @@ A virtual pet that talks about Rio's history, urbanism and the work of CPAP/IPP.
 3. **Every spec teaches something named.** It states its learning goals, and it closes only after the owner has explained the main ideas in their own words. If something is unclear, we go over it again before moving on.
 4. **The owner builds key parts.** Each spec leaves at least one small part of the real code to the owner, with tests ready. Claude gives hints first, and the solution only when asked.
 5. **Practice comes before more reading.** Each spec has at least one exercise: predict, build, break, decide or explain. Breaking things on purpose happens only in staging or on the owner's computer.
+    - Every exercise is reviewed: the owner presents it, Claude corrects it, and the owner presents a revised version.
+    - It is done only after that last step. If the first version needs no correction, it is done at once.
 6. **Study comes before each spec.** Every reading and exercise has a priority (P1 to P3), an estimated time and something to look for.
     - A spec's P1 readings and exercises must be done before it is planned or built. Its requirements may be drafted earlier.
     - Claude checks this with the owner at the start of the spec, and the result is recorded in its `validation.md`.

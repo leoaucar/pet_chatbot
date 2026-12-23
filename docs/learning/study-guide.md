@@ -49,6 +49,19 @@ These steps happen inside project time, about 25 minutes a day.
 - **Decide:** defend a choice, then argue for the alternative.
 - **Explain:** draw or tell how something works, without notes.
 
+## How an exercise is reviewed
+
+1. **Present.** Show your answer in any form: text, a photo of a drawing, code or a spoken-style explanation. Say how sure you are.
+2. **Correct.** Claude says what is right, what is wrong and what is missing. Gaps come as questions or hints, not as the finished answer.
+3. **Revise.** Change your answer in your own words. Don't copy the correction.
+4. **Present again.** Explain what you changed and why. Claude confirms, or points out what is still open.
+5. **Record.** The final version and the main correction go into `docs/learning/exercises/`, one file per spec. The correction also becomes a recall question.
+
+- **Time:** about 10 to 15 minutes per exercise, inside project time. P1 exercises are reviewed at the start of the spec, before planning.
+- **After two rounds,** we work through what is still unclear together, and you explain it once more at the next recall.
+- **No grades.** A mistake found here is cheaper than one found in production.
+- **The repo is public.** Leave out personal data, secrets and account names.
+
 ## Plan by spec
 
 ### 1. `cloud_foundation`: P1 2 h, P2 1 h 15
