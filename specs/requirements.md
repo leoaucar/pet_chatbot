@@ -33,9 +33,11 @@ It is a personal, unofficial prototype for a small team, and a learning project.
 | Identity | Public repo, unofficial app, no IPP or city logos | Works as a portfolio | No institutional weight |
 | Cost | At most US$ 5 a month | Forces low-cost design | Message limits |
 
-## 3. The two releases
+## 3. The releases
 
-Five days in total: the expanded MVP continues from the 2-day one. The owner may stop, or replan, after day 2. A day means 3 to 4 hours of the owner's time.
+Each release continues from the one before. The owner may stop, or replan, after day 2 and after day 5. A third release, the **10-day final MVP**, was added by the owner on 2026-12-23 to leave more time to learn. It adds few features: Terraform, better answers and a final review. The [roadmap](roadmap.md) describes it.
+
+The table compares the first two. A day means 3 to 4 hours of the owner's time.
 
 | | 2-day MVP | 5-day expanded MVP |
 |---|---|---|
@@ -58,6 +60,9 @@ Five days in total: the expanded MVP continues from the 2-day one. The owner may
 | 3 | `knowledge_search` | First documents, keyword search, test questions |
 | 4 | `pet_agent` | Chat, tools, limits, attack tests, chat deletion and the 30-day cleanup |
 | 5 | `hybrid_search` | Embeddings, compared with keyword search |
+| 6–7 | `terraform_setup` | The cloud setup as code |
+| 8–9 | `answer_quality` | More documents, more test questions, fewer weak answers |
+| 10 | `final_release` | Feedback, artwork, last checks and demo |
 
 ### If time runs out
 
@@ -187,12 +192,6 @@ Claude suggests the documents, and the owner approves each one. This happens in 
 | O1 | Are the message limits right? | 20 a day per user, 1,500 a month in total |
 | O2 | What are the other characters? | The owner describes them after the MVP |
 
-## 13. First readings
+## 13. Readings and exercises
 
-- **Go:** [A Tour of Go](https://go.dev/tour/)
-- **Cloud Run:** [What is Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run)
-- **Login:** [Google's OpenID Connect guide](https://developers.google.com/identity/openid-connect/openid-connect)
-- **Agents:** [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
-- **AI security:** [OWASP Top 10 for LLM applications](https://genai.owasp.org/llm-top-10/)
-- **Search:** [PostgreSQL full-text search](https://www.postgresql.org/docs/current/textsearch.html), then [pgvector](https://github.com/pgvector/pgvector)
-- **Privacy:** [LGPD, Law 13.709/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
+In the [study guide](../docs/learning/study-guide.md), with priorities and times.
