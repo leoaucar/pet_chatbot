@@ -8,6 +8,7 @@ Pereirinha: a virtual pet that talks about Rio's history, urbanism and CPAP/IPP.
 2. `specs/requirements.md`: what we are building.
 3. `specs/tech-stack.md` and `specs/roadmap.md`: the tools and the order.
 4. The folder of the spec you're working on.
+5. `docs/learning/next-session.md`: where we stopped. Update it at the end of each session.
 
 ## Spec-driven development
 
