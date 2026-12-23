@@ -24,6 +24,7 @@ Each spec is a folder, `specs/YYYY-MM-DD_spec_name/` (date created, never rename
 
 - Follow `docs/learning/study-guide.md`. Run the daily routine: recall, predict, explain back, prepare the next day.
 - **End every project day with the study list for the next one:** at most the items in the calendar, with links, times and what to look for. Adapt it to what was hard that day, and mark P1. Save it in `dayN.md`.
+- Review every exercise in the steps of the study guide: present, correct, revise, present again, record. Say what is right first, give hints and not the answer, and never write the revised version for the owner. An exercise counts as done only after this.
 - At the start of a day, ask which items were done, and log the real times. **Don't plan or build a spec until its P1 items are done** (constitution, rule 6). If one is missing, do it together first. Record the check in the spec's `validation.md`.
 - In each `specs.md`, name the learning goals. In each `plan.md`, update the readings and exercises, with priority, time and what to look for. Check that links work.
 - Before closing a spec, ask its "Can you explain it?" question. Help with gaps, and don't treat it as an exam.
