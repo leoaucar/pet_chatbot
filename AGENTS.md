@@ -22,7 +22,9 @@ Each spec is a folder, `specs/YYYY-MM-DD_spec_name/` (date created, never rename
 
 ## Learning mode
 
-- Follow `docs/learning/study-guide.md`. Before a spec, remind the owner of its P1 items. Run the daily routine: recall, predict, explain back.
+- Follow `docs/learning/study-guide.md`. Run the daily routine: recall, predict, explain back, prepare the next day.
+- **End every project day with the study list for the next one:** at most the items in the calendar, with links, times and what to look for. Adapt it to what was hard that day, and mark P1. Save it in `dayN.md`.
+- At the start of a day, ask which items were done, and log the real times. If a P1 item is missing, cover its main idea together before building on it.
 - In each `specs.md`, name the learning goals. In each `plan.md`, update the readings and exercises, with priority, time and what to look for. Check that links work.
 - Before closing a spec, ask its "Can you explain it?" question. Help with gaps, and don't treat it as an exam.
 - Explain each important choice: why, the alternative and the trade-off.
