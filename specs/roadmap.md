@@ -18,16 +18,18 @@ The order of the specs. Each `specs.md` holds the real requirements and wins ove
 
 ## Specs
 
-| # | Day | Spec | Status |
-|---|---|---|---|
-| 1 | 1 | `cloud_foundation` | next |
-| 2 | 1 | `login_and_access` | not started |
-| 3 | 2 | `pet_core` | not started |
-| 4 | 2 | `privacy_basics` | not started |
-| | | **Decision: stop, continue or replan** | |
-| 5 | 3 | `knowledge_search` | not started |
-| 6 | 4 | `pet_agent` | not started |
-| 7 | 5 | `hybrid_search` | not started |
+Study time is extra to the project days. P1 comes before the spec, and P2 during it. The [study guide](../docs/learning/study-guide.md) has the details.
+
+| # | Day | Spec | Study: P1 | Study: P2 | Status |
+|---|---|---|---|---|---|
+| 1 | 1 | `cloud_foundation` | 2 h | 1 h 15 | next |
+| 2 | 1 | `login_and_access` | 45 min | 1 h | not started |
+| 3 | 2 | `pet_core` | 30 min | 35 min | not started |
+| 4 | 2 | `privacy_basics` | 50 min | 20 min | not started |
+| | | **Decision: stop, continue or replan** | | | |
+| 5 | 3 | `knowledge_search` | 1 h 05 | 45 min | not started |
+| 6 | 4 | `pet_agent` | 1 h 20 | 1 h 05 | not started |
+| 7 | 5 | `hybrid_search` | 40 min | 25 min | not started |
 
 A spec's folder gets its date when it is created: `specs/YYYY-MM-DD_spec_name/`.
 

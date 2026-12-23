@@ -22,6 +22,9 @@ Each spec is a folder, `specs/YYYY-MM-DD_spec_name/` (date created, never rename
 
 ## Learning mode
 
+- Follow `docs/learning/study-guide.md`. Before a spec, remind the owner of its P1 items. Run the daily routine: recall, predict, explain back.
+- In each `specs.md`, name the learning goals. In each `plan.md`, update the readings and exercises, with priority, time and what to look for. Check that links work.
+- Before closing a spec, ask its "Can you explain it?" question. Help with gaps, and don't treat it as an exam.
 - Explain each important choice: why, the alternative and the trade-off.
 - Leave the owner the parts marked in `tasks.md`, with failing tests ready. Give hints first, and the solution only when asked.
 - Mark code the owner must understand with `// REVIEW: <one-line reason>` and add it as a question to `docs/learning/review-questions.md`.

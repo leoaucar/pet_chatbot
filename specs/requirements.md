@@ -187,12 +187,6 @@ Claude suggests the documents, and the owner approves each one. This happens in 
 | O1 | Are the message limits right? | 20 a day per user, 1,500 a month in total |
 | O2 | What are the other characters? | The owner describes them after the MVP |
 
-## 13. First readings
+## 13. Readings and exercises
 
-- **Go:** [A Tour of Go](https://go.dev/tour/)
-- **Cloud Run:** [What is Cloud Run](https://cloud.google.com/run/docs/overview/what-is-cloud-run)
-- **Login:** [Google's OpenID Connect guide](https://developers.google.com/identity/openid-connect/openid-connect)
-- **Agents:** [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
-- **AI security:** [OWASP Top 10 for LLM applications](https://genai.owasp.org/llm-top-10/)
-- **Search:** [PostgreSQL full-text search](https://www.postgresql.org/docs/current/textsearch.html), then [pgvector](https://github.com/pgvector/pgvector)
-- **Privacy:** [LGPD, Law 13.709/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
+In the [study guide](../docs/learning/study-guide.md), with priorities and times.
