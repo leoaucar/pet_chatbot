@@ -17,7 +17,7 @@ After this spec, the owner can explain:
 3. What each identity may do, and why it can't do more.
 4. What "scales to zero" means for cost and speed.
 
-**Before planning:** the P1 items of this spec in the [study guide](../../docs/learning/study-guide.md) (2 h).
+**Before planning:** the P1 items of this spec in the [study guide](../../docs/learning/study-guide.md) (2 h), with the exercise presented, corrected and presented again.
 
 **The owner writes:** the permissions of the deployment identity.
 
