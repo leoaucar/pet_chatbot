@@ -7,30 +7,29 @@ What to read, practice and be able to explain, in order of priority. The constit
 | Priority | Meaning | Total |
 |---|---|---|
 | **P1** | Do it before the spec starts. The decisions depend on it | 8 h 25 |
-| **P2** | Do it on the day shown below. It deepens what you already built | 6 h 05 |
+| **P2** | Do it before the day shown below. It deepens what you already built | 6 h 05 |
 | **P3** | Only if you're curious, on any day or after the MVP | 6 h 15 |
 
 - **This is extra to the 3 to 4 hours of a project day.** Inside those hours, it would take the place of building.
 - **Short on time? Do only P1,** and keep the exercise even if you skip a reading. Practice teaches more than another article.
 - **Stop when the time is up.** If a topic is still unclear, ask. That costs less than reading longer.
 
-## Ten-day calendar
+## What to do before each day
 
-P1 and P2 only: about 1 h 15 a day, after 2 hours of preparation.
+P1 and P2 only. At the end of each project day, Claude lists the items for the next one.
 
-| Day | Study | Time |
+| Before day | Study | Time |
 |---|---|---|
-| Before day 1 | Spec 1: all P1. Split it over two evenings if you like | 2 h |
-| 1 | Spec 2: P1. Spec 1: rollbacks and the "break" exercise | 1 h 15 |
-| 2 | Specs 3 and 4: P1. **2-day MVP** | 1 h 20 |
+| 1 | Specs 1 and 2: P1. Split it over two or three evenings | 2 h 45 |
+| 2 | Specs 3 and 4: P1. Spec 1: rollbacks and the "break" exercise | 1 h 50 |
 | 3 | Spec 5: P1. Spec 4: the "break" exercise | 1 h 25 |
 | 4 | Spec 6: P1 | 1 h 20 |
-| 5 | Spec 7: P1. Spec 6: the lethal trifecta and the "break" exercise. **5-day MVP** | 1 h 20 |
+| 5 | Spec 7: P1. Spec 6: the lethal trifecta and the "break" exercise | 1 h 20 |
 | 6 | Spec 8: P1. Spec 1: IAM and Workload Identity Federation | 1 h 10 |
 | 7 | Spec 8: P2. Spec 2: sessions and authorization | 1 h 25 |
 | 8 | Spec 9: P1. Spec 3: P2. Spec 2: the "decide" exercise | 1 h 20 |
 | 9 | Spec 5: P2. The lightest day, good for a P3 item | 45 min |
-| 10 | Spec 10: P1. Spec 6: function calling. Spec 7: P2. **Final MVP** | 1 h 10 |
+| 10 | Spec 10: P1. Spec 6: function calling. Spec 7: P2 | 1 h 10 |
 
 **The days don't need to be in a row.** Two or three project days a week would give each topic time to settle, and make the recall questions more useful. That takes about four weeks.
 
@@ -41,6 +40,7 @@ These steps happen inside project time, about 25 minutes a day.
 1. **Recall, 10 min, at the start.** Answer five questions from `review-questions.md` without looking. Repeat the ones you missed the next day.
 2. **Predict, before each important step.** Say what you expect to happen, then run it. A wrong guess shows what to study.
 3. **Explain back, 15 min, at the end.** Explain the day's main idea in your own words. Claude points out gaps, and the result goes into `dayN.md`.
+4. **Prepare the next day, 2 min.** Claude lists what to do before the next day, with links, times and what to look for. The list follows the calendar, and changes with what was hard today. It also goes into `dayN.md`.
 
 ## Kinds of exercise
 
