@@ -1,6 +1,6 @@
 # Tech stack
 
-**Status:** draft, waiting for the owner's approval.
+**Status:** approved. Approved by the owner on 2026-12-23.
 
 What we use, why, the alternative and the cost of the choice.
 
@@ -109,7 +109,7 @@ GitHub Actions ──> staging ──> owner approves ──> production
 ### Setup scripts first, Terraform later
 - **Why:** running each `gcloud` command once shows what every piece does.
 - **Alternative:** Terraform from day 1, which is repeatable and valued in DevOps, but one more thing to learn in a tight first day.
-- **Trade-off:** changes made by hand can drift from the scripts. Terraform is the first item after the MVP.
+- **Trade-off:** changes made by hand can drift from the scripts. Terraform replaces them in `terraform_setup`, on days 6 and 7.
 
 ## Delivery and quality
 
@@ -143,7 +143,7 @@ Database tests run against a temporary PostgreSQL in Docker, on GitHub and on th
 
 ## Not in the MVP
 
-Terraform, Kubernetes, Redis, a vector database, agent frameworks, front-end frameworks and a custom domain.
+Kubernetes, Redis, a vector database, agent frameworks, front-end frameworks and a custom domain.
 
 ## Sources
 

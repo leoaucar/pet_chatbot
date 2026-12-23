@@ -1,6 +1,6 @@
 # Constitution
 
-**Status:** draft, waiting for the owner's approval.
+**Status:** approved. Approved by the owner on 2026-12-23.
 
 The rules every spec, plan and line of code must follow. If a spec conflicts with this file, the spec changes, not the rule. Changing a rule takes its own pull request and the owner's approval.
 

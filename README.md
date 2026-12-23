@@ -9,5 +9,5 @@ A virtual pet for the phone that talks about Rio de Janeiro's history and urbani
 - [Requirements](specs/requirements.md): what it should do
 - [Constitution](specs/constitution.md): the rules it follows
 - [Tech stack](specs/tech-stack.md): Go, PostgreSQL and Google Cloud, and why
-- [Roadmap](specs/roadmap.md): a 2-day and a 5-day version
+- [Roadmap](specs/roadmap.md): a 2-day, a 5-day and a 10-day version
 - [Study guide](docs/learning/study-guide.md): readings and exercises, with priorities and times
